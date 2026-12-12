@@ -16,7 +16,7 @@
 
 ---
 
-## Persona n°2 (Alternatif) : Jean-Michel Garnier (Le Retraité amateur de vieux films, peu à l'aise avec le numérique)
+## Persona n°2 : Jean-Michel Garnier (Le Retraité amateur de vieux films, peu à l'aise avec le numérique)
 
 - **Âge :** 68 ans
 - **Parcours :** Ancien comptable à la retraite.
