@@ -1,15 +1,11 @@
-services:
-  web:
-    build: ./docker/php
-    ports:
-      - "8080:80"
-    volumes:
-      - ./:/var/www/html
-    depends_on:
-      - db
-
   db:
     image: postgres:15
+    command: >
+      postgres
+      -c shared_buffers=1GB
+      -c work_mem=64MB
+      -c maintenance_work_mem=1GB
+      -c max_wal_size=4GB
     environment:
       POSTGRES_USER: root
       POSTGRES_PASSWORD: root
@@ -17,4 +13,8 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+      - pgdata:/var/lib/postgresql/data
+      - ./livrables/livrable05/SQL/schema_bd.sql:/docker-entrypoint-initdb.d/schema.sql
+
+volumes:
+  pgdata:
