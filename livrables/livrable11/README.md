@@ -1,20 +1,16 @@
 # Livrable 11 : Prototypage de l'application — AISM Films
 
-**Projet :** SAÉ 3.01 – Système d'information sur le cinéma et l'audiovisuel  
-**Équipe (Groupe B) :** Shayan ISSAC, Ilyass EL FARDI, Muhammad Mousa MOHAMMED, Alex DRUZ-HARTMANN  
-
----
 
 ## 1. Liste des tâches à effectuer par l'utilisateur
 
-L'application **AISM Films** permet aux visiteurs d'explorer une base de données cinématographique enrichie à travers les actions suivantes :
+L'application **AISM Films** permet aux visiteurs d'explorer une base de données cinématographique à travers les actions suivantes :
 
 * **Consulter l'accueil et les tendances :** Découvrir les films à l'affiche, les films tendances et les personnalités populaires dès l'arrivée sur le site.
 * **Effectuer une recherche simple :** Rechercher rapidement un film, une série ou une personne depuis la barre de recherche présente dans l'en-tête de toutes les pages.
 * **Effectuer une recherche avancée :** Filtrer les résultats (par type d'œuvre, genre ou plage de dates), activer la recherche approximative (tolérance aux fautes de frappe) et trier les résultats (par date de sortie, note ou ordre alphabétique).
-* **Consulter une fiche Film :** Visualiser les informations détaillées d'un film (affiche, bande-annonce, date de sortie, durée, genres, synopsis, réalisateurs, scénaristes, films similaires et casting cliquable).
+* **Consulter une fiche Film :** Visualiser les informations détaillées d'un film (affiche, bande-annonce, date de sortie, durée, genres, synopsis, réalisateurs, scénaristes, films similaires et casting).
 * **Consulter une fiche Série :** Accéder aux informations générales d'une série, naviguer entre les différentes saisons via des onglets dédiés et consulter le détail de chaque épisode (numéro, titre, note, résumé, date de diffusion).
-* **Consulter une fiche Personne :** Découvrir la biographie, les informations personnelles (date et lieu de naissance, taille, noms alternatifs) et la filmographie cliquable d'un acteur ou réalisateur.
+* **Consulter une fiche Personne :** Découvrir la biographie, les informations personnelles (date et lieu de naissance, taille, noms alternatifs) et la filmographie d'un acteur ou réalisateur.
 * **Naviguer par rebond :** Passer directement d'une fiche œuvre à la fiche d'un acteur du casting, et inversement d'une fiche personne vers ses films les mieux notés.
 * **Gérer une Wishlist locale :** Ajouter ou retirer des films et séries dans « Ma Wishlist » (sauvegardée localement sur le navigateur, sans création de compte ni collecte de données personnelles).
 * **Trouver les éléments en commun :** Sélectionner deux personnes pour afficher leurs œuvres communes, ou sélectionner deux œuvres pour lister les personnes ayant participé aux deux.
@@ -26,19 +22,19 @@ L'application **AISM Films** permet aux visiteurs d'explorer une base de donnée
 ## 2. User Stories (synthèse du Livrable 9)
 
 ### Profil 1 : Le grand public (utilisateur occasionnel)
-*En tant que* visiteur occasionnel, *je veux* voir dès la page d'accueil les films et acteurs tendances *afin de* trouver rapidement une idée de film à regarder.
-*En tant que* visiteur, *je veux* consulter la fiche d'un film ou d'une série avec son synopsis, sa bande-annonce et son casting *afin de* savoir de quoi parle l'œuvre avant de la visionner.
-*En tant que* visiteur, *je veux* pouvoir enregistrer des œuvres dans ma wishlist sans avoir à créer de compte *afin de* retrouver mes envies de visionnage tout en protégeant mes données personnelles.
+*En tant que* visiteur occasionnel, je veux voir dès la page d'accueil les films et acteurs tendances afin de trouver rapidement une idée de film à regarder.
+*En tant que* visiteur, je veux consulter la fiche d'un film ou d'une série avec son synopsis, sa bande-annonce et son casting afin de savoir de quoi parle l'œuvre avant de la visionner.
+*En tant que* visiteur, je veux pouvoir enregistrer des œuvres dans ma wishlist sans avoir à créer de compte afin de retrouver mes envies de visionnage tout en protégeant mes données personnelles.
 
 ### Profil 2 : Le cinéphile passionné
- *En tant que* cinéphile, *je veux* naviguer d'un acteur vers sa filmographie puis vers d'autres films similaires *afin d'*explorer en profondeur l'univers d'un artiste.
-*En tant que* cinéphile, *je veux* que le moteur de recherche tolère les fautes de frappe dans les noms étrangers ou complexes *afin de* retrouver une œuvre même si j'orthographie mal son titre.
-*En tant que* cinéphile, *je veux* comparer deux acteurs ou deux réalisateurs *afin de* connaître tous les films sur lesquels ils ont collaboré.
-*En tant que* cinéphile, *je veux* connaître le chemin le plus court reliant deux acteurs à travers leurs films *afin de* découvrir les liens cachés entre différentes générations du cinéma.
+ *En tant que* cinéphile, je veux naviguer d'un acteur vers sa filmographie puis vers d'autres films similaires afin d'explorer en profondeur l'univers d'un artiste.
+*En tant que* cinéphile, je veux que le moteur de recherche tolère les fautes de frappe dans les noms étrangers ou complexes afin de retrouver une œuvre même si j'orthographie mal son titre.
+*En tant que* cinéphile, je veux comparer deux acteurs ou deux réalisateurs afin de connaître tous les films sur lesquels ils ont collaboré.
+*En tant que* cinéphile, je veux connaître le chemin le plus court reliant deux acteurs à travers leurs films afin de découvrir les liens cachés entre différentes générations du cinéma.
 
 ### Profil 3 : Le professionnel ou chercheur du cinéma
-*En tant que* professionnel du secteur, *je veux* filtrer les recherches par plage d'années et trier les résultats *afin d'*analyser précisément la production cinématographique sur une période donnée.
-*En tant que* professionnel, *je veux* accéder au détail complet des saisons et épisodes d'une série ainsi qu'à l'équipe technique (réalisateurs, scénaristes) *afin de* disposer d'une fiche de référence fiable.
+*En tant que* professionnel du secteur, je veux filtrer les recherches par plage d'années et trier les résultats afin d'analyser précisément la production cinématographique sur une période donnée.
+*En tant que* professionnel, je veux accéder au détail complet des saisons et épisodes d'une série ainsi qu'à l'équipe technique (réalisateurs, scénaristes) afin de disposer d'une fiche de référence fiable.
 
 ---
 
