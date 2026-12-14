@@ -22,19 +22,19 @@ L'application **AISM Films** permet aux visiteurs d'explorer une base de donnée
 ## 2. User Stories (synthèse du Livrable 9)
 
 ### Profil 1 : Le grand public (utilisateur occasionnel)
-*En tant que* visiteur occasionnel, je veux voir dès la page d'accueil les films et acteurs tendances afin de trouver rapidement une idée de film à regarder.
-*En tant que* visiteur, je veux consulter la fiche d'un film ou d'une série avec son synopsis, sa bande-annonce et son casting afin de savoir de quoi parle l'œuvre avant de la visionner.
-*En tant que* visiteur, je veux pouvoir enregistrer des œuvres dans ma wishlist sans avoir à créer de compte afin de retrouver mes envies de visionnage tout en protégeant mes données personnelles.
+En tant que visiteur occasionnel, je veux voir dès la page d'accueil les films et acteurs tendances afin de trouver rapidement une idée de film à regarder.
+En tant que visiteur, je veux consulter la fiche d'un film ou d'une série avec son synopsis, sa bande-annonce et son casting afin de savoir de quoi parle l'œuvre avant de la visionner.
+En tant que visiteur, je veux pouvoir enregistrer des œuvres dans ma wishlist sans avoir à créer de compte afin de retrouver mes envies de visionnage tout en protégeant mes données personnelles.
 
 ### Profil 2 : Le cinéphile passionné
- *En tant que* cinéphile, je veux naviguer d'un acteur vers sa filmographie puis vers d'autres films similaires afin d'explorer en profondeur l'univers d'un artiste.
-*En tant que* cinéphile, je veux que le moteur de recherche tolère les fautes de frappe dans les noms étrangers ou complexes afin de retrouver une œuvre même si j'orthographie mal son titre.
-*En tant que* cinéphile, je veux comparer deux acteurs ou deux réalisateurs afin de connaître tous les films sur lesquels ils ont collaboré.
-*En tant que* cinéphile, je veux connaître le chemin le plus court reliant deux acteurs à travers leurs films afin de découvrir les liens cachés entre différentes générations du cinéma.
+En tant que cinéphile, je veux naviguer d'un acteur vers sa filmographie puis vers d'autres films similaires afin d'explorer en profondeur l'univers d'un artiste.
+En tant que cinéphile, je veux que le moteur de recherche tolère les fautes de frappe dans les noms étrangers ou complexes afin de retrouver une œuvre même si j'orthographie mal son titre.
+En tant que cinéphile, je veux comparer deux acteurs ou deux réalisateurs afin de connaître tous les films sur lesquels ils ont collaboré.
+En tant que cinéphile, je veux connaître le chemin le plus court reliant deux acteurs à travers leurs films afin de découvrir les liens cachés entre différentes générations du cinéma.
 
 ### Profil 3 : Le professionnel ou chercheur du cinéma
-*En tant que* professionnel du secteur, je veux filtrer les recherches par plage d'années et trier les résultats afin d'analyser précisément la production cinématographique sur une période donnée.
-*En tant que* professionnel, je veux accéder au détail complet des saisons et épisodes d'une série ainsi qu'à l'équipe technique (réalisateurs, scénaristes) afin de disposer d'une fiche de référence fiable.
+En tant que professionnel du secteur, je veux filtrer les recherches par plage d'années et trier les résultats afin d'analyser précisément la production cinématographique sur une période donnée.
+En tant que professionnel, je veux accéder au détail complet des saisons et épisodes d'une série ainsi qu'à l'équipe technique (réalisateurs, scénaristes) afin de disposer d'une fiche de référence fiable.
 
 ---
 
@@ -53,7 +53,7 @@ L'application **AISM Films** permet aux visiteurs d'explorer une base de donnée
 
 ### Scénario 3 : Recherche approximative et croisement de données
 1. **Recherche avancée :** L'utilisateur clique sur *Recherche avancée* dans la barre de navigation.
-2. **Saisie avec faute de frappe :** Il saisit un nom approximatif (ex. « Tarantno ») avec l'option de recherche approximative activée et filtre par période.
+2. **Saisie avec faute de frappe :** Il saisit un nom approximatif (ex. " Tarantno " au lieu de " Tarantino ") avec l'option de recherche approximative activée et filtre par période.
 3. **Analyse de liens :** Il se rend ensuite sur l'outil de rapprochement pour afficher la chaîne la plus courte reliant deux acteurs choisis via leurs films communs.
 
 ---
@@ -74,7 +74,7 @@ Les écrans principaux conçus sont :
 
 ## 5. Choix graphiques et Design (UI/UX)
 
-* **Identité visuelle et palette de couleurs :** Nous avons opté pour un **thème sombre** (fond noir `#000000` et cartes violet très foncé `#160B28`) rehaussé d'accents **violet électrique** (`#7C3AED` / `#8B5CF6`) et de typographies blanches. Ce contraste élevé rappelle l'ambiance des salles de cinéma et met en valeur les couleurs des affiches de films.
+* **Identité visuelle et palette de couleurs :** Nous avons opté pour un **thème sombre** (fond noir et cartes violet très foncé) rehaussé d'accents **violet électrique** et de typographies blanches. Ce contraste élevé rappelle l'ambiance des salles de cinéma et met en valeur les couleurs des affiches de films.
 * **Hiérarchie et lisibilité :** Les contenus sont organisés en sections distinctes avec des cartes aux coins arrondis et des visuels homogènes (rectangles verticaux pour les affiches d'œuvres, cercles entourés d'un liseré violet pour les portraits des personnalités).
 * **Intégration technique prévue (Bootstrap) :** La disposition en grilles et en cartes a été pensée pour être facilement transposée avec le framework **Bootstrap** lors du développement de l'application.
 * **Respect du RGPD (Privacy by Design) :** Conformément aux choix définis dans le Livrable 4, aucun bouton *Connexion* ou *Inscription* n'est présent sur l'interface. L'application ne collecte aucune donnée personnelle et stocke uniquement les préférences de wishlist en local sur le navigateur de l'utilisateur.
@@ -83,7 +83,7 @@ Les écrans principaux conçus sont :
 
 ## 6. Sources des données, crédits et licences
 
-Aucune image générée par intelligence artificielle n'est utilisée dans ce prototype. L'ensemble des ressources externes utilisées respecte les conditions d'attribution suivantes :
+Aucune image générée par intelligence artificielle n'est utilisée dans ce prototype (Nous avons seulement généré les petits + et - pour ajouter et enlever de la wishlist). L'ensemble des ressources externes utilisées respecte les conditions d'attribution suivantes :
 
 * **Données cinématographiques principales :** Jeux de données publics **IMDb** (`imdb.com/interfaces`), utilisés conformément aux conditions d'utilisation non commerciale d'IMDb.
 * **Enrichissement visuel et textuel (affiches, portraits, synopsis) :** API **TMDB (The Movie Database)** (`themoviedb.org`), utilisée dans un cadre éducatif et non commercial avec mention de la source.
